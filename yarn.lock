@@ -48,7 +48,7 @@ __metadata:
     next-themes: "npm:0.4.6"
     pixi.js: "npm:8.23.0"
     playwright: "npm:1.65.1"
-    posthog-js: "npm:1.456.2"
+    posthog-js: "npm:1.456.3"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
     storybook: "npm:10.6.10"
@@ -3249,7 +3249,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/core@npm:^1.69.2, @posthog/core@npm:^1.69.4":
+"@posthog/core@npm:^1.69.2, @posthog/core@npm:^1.69.6":
   version: 1.71.5
   resolution: "@posthog/core@npm:1.71.5"
   dependencies:
@@ -10463,12 +10463,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"posthog-js@npm:1.456.2":
-  version: 1.456.2
-  resolution: "posthog-js@npm:1.456.2"
+"posthog-js@npm:1.456.3":
+  version: 1.456.3
+  resolution: "posthog-js@npm:1.456.3"
   dependencies:
     "@posthog/browser-common": "npm:^0.14.2"
-    "@posthog/core": "npm:^1.69.4"
+    "@posthog/core": "npm:^1.69.6"
     "@posthog/types": "npm:^1.428.0"
     core-js: "npm:^3.49.0"
     dompurify: "npm:^3.4.18"
@@ -10485,7 +10485,7 @@ __metadata:
       optional: true
     react:
       optional: true
-  checksum: 10c0/6acf06ecdece7b377fe1c866dd4debc6adc41230a75a27a05dc7ea35d0e6d53cfaadac60fc8c65d9b8047dab1a01deb8499b7c1c1eabfa3f3fe80730be8c01bf
+  checksum: 10c0/a372a58bd782ddfc263a94f56b28b4d42e2c9e0b1bf6d316c9b958a1b8973d70be76b41866a5dc981de70435facf6c85cb3811e52378af3151bf48ad832d8dcf
   languageName: node
   linkType: hard
 
