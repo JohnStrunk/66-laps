@@ -36,14 +36,14 @@ __metadata:
     "@vitest/browser": "npm:5.1.2"
     "@vitest/browser-playwright": "npm:5.1.2"
     eslint: "npm:10.16.0"
-    eslint-config-next: "npm:16.4.6"
+    eslint-config-next: "npm:16.5.0"
     eslint-plugin-storybook: "npm:11.0.0"
     jsdom: "npm:31.0.1"
     jspdf: "npm:4.2.1"
     jspdf-autotable: "npm:5.0.9"
     lucide-react: "npm:1.86.0"
     monocart-coverage-reports: "npm:3.3.1"
-    motion: "npm:14.14.0"
+    motion: "npm:15.0.1"
     next: "npm:16.4.6"
     next-themes: "npm:0.4.6"
     pixi.js: "npm:8.23.0"
@@ -2491,13 +2491,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@next/eslint-plugin-next@npm:16.4.6":
-  version: 16.4.6
-  resolution: "@next/eslint-plugin-next@npm:16.4.6"
+"@next/eslint-plugin-next@npm:16.5.0":
+  version: 16.5.0
+  resolution: "@next/eslint-plugin-next@npm:16.5.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:4.9.1"
     fast-glob: "npm:3.3.1"
-  checksum: 10c0/e8b6b3835f04b632e7a85703a175869fc8c573c15c6883210ea2bcf05d3fcfffcf8667ca16608d3aefd0b869d4c306f5821f3548cab8ad519ee25d250182bb54
+  checksum: 10c0/50e6d16d8088c8230bd11d3a45efaad3223bed2e37e0e81080e214f05d030dcc958472e43f2d16dfc8cc8080f1d141f0a7995030e185f690dc66dbdfe82a9a1c
   languageName: node
   linkType: hard
 
@@ -6744,11 +6744,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-next@npm:16.4.6":
-  version: 16.4.6
-  resolution: "eslint-config-next@npm:16.4.6"
+"eslint-config-next@npm:16.5.0":
+  version: 16.5.0
+  resolution: "eslint-config-next@npm:16.5.0"
   dependencies:
-    "@next/eslint-plugin-next": "npm:16.4.6"
+    "@next/eslint-plugin-next": "npm:16.5.0"
     eslint-import-resolver-node: "npm:^0.3.6"
     eslint-import-resolver-typescript: "npm:^3.5.2"
     eslint-plugin-import: "npm:^2.32.0"
@@ -6759,11 +6759,11 @@ __metadata:
     typescript-eslint: "npm:^8.56.0"
   peerDependencies:
     eslint: ">=9.0.0"
-    typescript: ">=3.3.1"
+    typescript: ">=4.8.4 <6.1.0"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/e67ac6339eb0cedd1101192f342dddf22911f8dc645bed17c20dab604a4a04604f69dca067ddd171cae7d25083a374ffe1578d31d0332d6c0c59f8cb228f7638
+  checksum: 10c0/f2923517a13303515a38a8b16baaebf14cc354fa523accb0bb2676b8efc16c9e09c2fc614a5eba7371e8eefacf26713eb01cfd9d8e13ce2e85cf71396409b32f
   languageName: node
   linkType: hard
 
@@ -7302,13 +7302,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:14.14.0":
-  version: 14.14.0
-  resolution: "framer-motion@npm:14.14.0"
+"framer-motion@npm:15.0.1":
+  version: 15.0.1
+  resolution: "framer-motion@npm:15.0.1"
   dependencies:
-    motion-dom: "npm:14.14.0"
-    motion-utils: "npm:14.7.0"
-    tslib: "npm:^2.4.0"
+    motion-dom: "npm:15.0.1"
+    motion-utils: "npm:15.0.0"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -7320,7 +7319,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10c0/405c7ac033bcc308a2444f54526cfc100b2a4373db66ec6d0da5b97c799802490c72a4623d1929a52642470ce6b5c451a1f15806d8bb8c9498a2e5b3d88825e3
+  checksum: 10c0/57a743e9ff378d516f5f624c4c0a3766e75503991a65ebe50c94606a5909fa6293f30b0f2e78407cfc902ddaef1710df26d554ab4c9286b4c7526155a6733607
   languageName: node
   linkType: hard
 
@@ -9211,28 +9210,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:14.14.0":
-  version: 14.14.0
-  resolution: "motion-dom@npm:14.14.0"
+"motion-dom@npm:15.0.1":
+  version: 15.0.1
+  resolution: "motion-dom@npm:15.0.1"
   dependencies:
-    motion-utils: "npm:14.7.0"
-  checksum: 10c0/8a320425f280d2b413bc4da3b161da30d192180e5b367c4379e17eccdb6070089c71ab794267f073ff4dbeea31b75dfdbfd45d44d9888865fc0b0d22d3ec13c5
+    motion-utils: "npm:15.0.0"
+  checksum: 10c0/c1c0fbe53082a7132a5004d4726c231282dce83be34e168ddc1a03aaffc4974dac21ea452d0ba3e99c06a541e5458a39e45fe5e5ae2c3375bb4bc58755424151
   languageName: node
   linkType: hard
 
-"motion-utils@npm:14.7.0":
-  version: 14.7.0
-  resolution: "motion-utils@npm:14.7.0"
-  checksum: 10c0/99f4fff3c164998a053ae698f171858735631d4da980d27de67817899a708b2d6ba7246a8fb007b1d883dfd90ee06cfaa1dcfb55abb00511c8e169eb0bd14769
+"motion-utils@npm:15.0.0":
+  version: 15.0.0
+  resolution: "motion-utils@npm:15.0.0"
+  checksum: 10c0/caa96496d2ccfbfbcc4dc177a1629c50068d566dfcffe4217c4e5eccdcd54430e39ebae1252c068d4d882d5c7e981291b082b81995f8f27cd798c79cfd0e1b17
   languageName: node
   linkType: hard
 
-"motion@npm:14.14.0":
-  version: 14.14.0
-  resolution: "motion@npm:14.14.0"
+"motion@npm:15.0.1":
+  version: 15.0.1
+  resolution: "motion@npm:15.0.1"
   dependencies:
-    framer-motion: "npm:14.14.0"
-    tslib: "npm:^2.4.0"
+    framer-motion: "npm:15.0.1"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -9244,7 +9242,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10c0/1edade40f79b69a1ad187e2023b869a49575c92f25a30cd3781d574e484aea077e0d239cb2243b4b2b72421b13f430f7491ce8d2782a30158b8378308d090322
+  checksum: 10c0/75ff3f3faa3942e80b0c899bc6d0213b84a9d9cbad36d16c3238ea4f3b03386918e5c3ea2c8505b1da0a1ef962013eeef7b93e693fb2a72bdac18ff92399c65a
   languageName: node
   linkType: hard
 
