@@ -42,8 +42,8 @@
   "devDependencies": {
     "@cucumber/cucumber": "13.3.0",
     "@opentelemetry/api": "1.10.0",
-    "@opentelemetry/context-async-hooks": "3.1.1",
-    "@opentelemetry/core": "3.1.1",
+    "@opentelemetry/context-async-hooks": "3.1.2",
+    "@opentelemetry/core": "3.1.2",
     "@opentelemetry/sdk-trace-base": "2.12.0",
     "@playwright/test": "1.65.2",
     "@storybook/addon-themes": "11.0.0",
