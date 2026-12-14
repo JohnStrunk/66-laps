@@ -59,7 +59,7 @@
     "@vitest/browser": "5.1.2",
     "@vitest/browser-playwright": "5.1.2",
     "eslint": "10.16.0",
-    "eslint-config-next": "16.5.0",
+    "eslint-config-next": "16.5.1",
     "eslint-plugin-storybook": "11.0.2",
     "jsdom": "31.0.1",
     "monocart-coverage-reports": "3.3.1",
