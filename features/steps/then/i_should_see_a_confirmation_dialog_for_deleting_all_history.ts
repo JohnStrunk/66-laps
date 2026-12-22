@@ -4,7 +4,7 @@ import { waitForVisible } from '../../support/utils';
 import { expect } from '@playwright/test';
 
 Then('I should see a confirmation dialog for deleting all history', async function (this: CustomWorld) {
-  const dialog = this.page!.locator('[role="dialog"]');
+  const dialog = this.page!.locator('[data-testid="delete-all-dialog"]');
   await waitForVisible(dialog);
   await expect(dialog).toBeVisible();
   const title = dialog.locator('header, h2, [data-slot="header"]');

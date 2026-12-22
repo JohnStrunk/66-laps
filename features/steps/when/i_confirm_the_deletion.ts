@@ -8,6 +8,6 @@ When('I confirm the deletion', async function (this: CustomWorld) {
   await confirmButton.click();
 
   // Wait for the modal to close
-  const dialog = this.page!.locator('[role="dialog"]');
+  const dialog = this.page!.locator('[data-testid="delete-race-dialog"]');
   await waitForHidden(dialog);
 });

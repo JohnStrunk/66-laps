@@ -1,6 +1,7 @@
 import { setWorldConstructor, World, IWorldOptions } from '@cucumber/cucumber';
 import { Browser, BrowserContext, Page } from 'playwright';
 import { SwimmerModel } from '../../src/modules/SwimmerModel';
+import { MockPostHogClient } from './analytics';
 
 export class CustomWorld extends World {
   browser?: Browser;
@@ -16,6 +17,10 @@ export class CustomWorld extends World {
   cucumberVersion?: string;
   verificationSuccess?: boolean;
   verificationError?: unknown;
+
+  // Analytics state
+  mockPostHog?: MockPostHogClient;
+  consoleErrors?: string[];
 
   [key: string]: unknown;
   pdfDuration?: number;

@@ -10,6 +10,7 @@ import { Suspense, useEffect } from "react";
 import posthog from 'posthog-js';
 import { PostHogProvider as PHProvider } from 'posthog-js/react';
 import { useBellLapStore } from '@/modules/bellLapStore';
+import { capturePostHogEvent } from '@/modules/phEvents';
 
 function GlobalTimer() {
     const view = useBellLapStore(state => state.view);
@@ -28,44 +29,56 @@ function GlobalTimer() {
     return null;
 }
 
+function ensurePostHogInitialized(): void {
+    const postHogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+    if (typeof window !== 'undefined' && postHogKey && !posthog.__loaded) {
+        posthog.init(postHogKey, {
+            api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST || 'https://us.i.posthog.com',
+            person_profiles: 'always', // or 'always' to create profiles for anonymous users as well
+            capture_pageview: false, // Disable automatic pageview capture, as we capture manually
+            capture_pageleave: true, // Capture pageleave events
+        });
+    }
+}
+
 function PostHogProvider({ children }: { children: React.ReactNode }) {
+    const postHogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+
     useEffect(() => {
-        if (process.env.NEXT_PUBLIC_POSTHOG_KEY) {
-            posthog.init(process.env.NEXT_PUBLIC_POSTHOG_KEY as string, {
-                api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST || 'https://us.i.posthog.com',
-                person_profiles: 'always', // or 'always' to create profiles for anonymous users as well
-                capture_pageview: false, // Disable automatic pageview capture, as we capture manually
-                capture_pageleave: true, // Capture pageleave events
-            })
-        }
-    }, [])
+        ensurePostHogInitialized();
+    }, []);
+
+    if (!postHogKey) {
+        return <>{children}</>;
+    }
 
     return (
         <PHProvider client={posthog}>
             <SuspendedPostHogPageView />
             {children}
         </PHProvider>
-    )
+    );
 }
 
 function PostHogPageView() {
-    const pathname = usePathname()
-    const searchParams = useSearchParams()
-    const posthog = usePostHog()
+    const pathname = usePathname();
+    const searchParams = useSearchParams();
+    const posthogClient = usePostHog();
 
     // Track pageviews
     useEffect(() => {
-        if (pathname && posthog) {
-            let url = window.origin + pathname
+        ensurePostHogInitialized();
+        if (pathname && posthogClient) {
+            let url = window.origin + pathname;
             if (searchParams.toString()) {
                 url = url + "?" + searchParams.toString();
             }
 
-            posthog.capture('$pageview', { '$current_url': url })
+            capturePostHogEvent(posthogClient, '$pageview', { '$current_url': url });
         }
-    }, [pathname, searchParams, posthog])
+    }, [pathname, searchParams, posthogClient]);
 
-    return null
+    return null;
 }
 
 // Wrap PostHogPageView in Suspense to avoid the useSearchParams usage above

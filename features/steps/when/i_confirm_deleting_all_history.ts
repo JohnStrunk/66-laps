@@ -8,6 +8,6 @@ When('I confirm deleting all history', async function (this: CustomWorld) {
   await confirmButton.click();
 
   // Wait for the modal to close
-  const dialog = this.page!.locator('[role="dialog"]');
+  const dialog = this.page!.locator('[data-testid="delete-all-dialog"]');
   await waitForHidden(dialog);
 });
