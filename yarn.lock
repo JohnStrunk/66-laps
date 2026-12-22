@@ -41,7 +41,7 @@ __metadata:
     jsdom: "npm:31.3.0"
     jspdf: "npm:4.2.1"
     jspdf-autotable: "npm:5.0.9"
-    lucide-react: "npm:1.91.0"
+    lucide-react: "npm:1.92.0"
     monocart-coverage-reports: "npm:3.3.1"
     motion: "npm:15.0.2"
     next: "npm:16.5.1"
@@ -8597,16 +8597,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:1.91.0":
-  version: 1.91.0
-  resolution: "lucide-react@npm:1.91.0"
+"lucide-react@npm:1.92.0":
+  version: 1.92.0
+  resolution: "lucide-react@npm:1.92.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/1264d8f87142e97578658670c3fa025f0249860c9739788c1bb7c5db5b6aa80340b0b29255f76616ef1579bfbe28c47b2d20c73e27b6ddaa48e85d87c65582b3
+  checksum: 10c0/d1d3bf6c90c29d964ace558955af552592c99e1c194f7da554595b6d1c55da745d236d4312a3e1cc9f20629963777fc4650161da61ead175609e149caf6eac1f
   languageName: node
   linkType: hard
 
