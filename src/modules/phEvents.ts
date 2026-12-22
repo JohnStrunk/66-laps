@@ -3,9 +3,28 @@
  */
 
 import { SettingsValue } from "@/components/Settings/Settings";
-import { PostHog } from "posthog-js";
+import { CaptureResult, PostHog } from "posthog-js";
 
 export type CourseTypes = "SC" | "LC" | "all";
+
+/**
+ * Captures a PostHog event only when the PostHog client has been initialized.
+ *
+ * @param postHog - The PostHog analytics instance
+ * @param eventName - The event name to capture
+ * @param properties - Optional event properties
+ * @returns The result of the PostHog `capture` method, or undefined if PostHog is not initialized
+ */
+export function capturePostHogEvent(
+    postHog: PostHog | undefined,
+    eventName: string,
+    properties?: Record<string, unknown>,
+): CaptureResult | undefined {
+    if (!postHog?.__loaded) {
+        return undefined;
+    }
+    return postHog.capture(eventName, properties);
+}
 
 /**
  * Event to be triggered when a user downloads a counter sheet.
@@ -21,8 +40,8 @@ export function ph_event_download_sheet(
     sheetName: string,
     course: CourseTypes,
     isExternal: boolean
-) {
-    return postHog?.capture("download_sheet", {
+): CaptureResult | undefined {
+    return capturePostHogEvent(postHog, "download_sheet", {
         name: sheetName,
         course: course,
         isExternal: isExternal,
@@ -41,8 +60,8 @@ export function ph_event_link_out(
     postHog: PostHog | undefined,
     name: string,
     url: string,
-) {
-    return postHog?.capture("link_out", {
+): CaptureResult | undefined {
+    return capturePostHogEvent(postHog, "link_out", {
         name: name,
         url: url,
     });
@@ -62,8 +81,8 @@ export function ph_event_swimulation(
     settings: SettingsValue,
     isCompleted: boolean,
     elapsedTimeSec: number,
-) {
-    postHog?.capture("swimulation_end", {
+): CaptureResult | undefined {
+    return capturePostHogEvent(postHog, "swimulation_end", {
         ...settings,
         isCompleted: isCompleted,
         elapsedTimeSec: elapsedTimeSec,
@@ -80,8 +99,8 @@ export function ph_event_swimulation(
 export function ph_event_set_theme(
     postHog: PostHog | undefined,
     themeName: string,
-) {
-    return postHog?.capture("set_theme", {
+): CaptureResult | undefined {
+    return capturePostHogEvent(postHog, "set_theme", {
         theme: themeName,
     });
 }
@@ -101,8 +120,8 @@ export function ph_event_bell_lap_race_start(
     laneCount: number,
     eventNumber: string,
     heatNumber: string
-) {
-    return postHog?.capture("bell_lap_race_start", {
+): CaptureResult | undefined {
+    return capturePostHogEvent(postHog, "bell_lap_race_start", {
         event,
         laneCount,
         eventNumber,
@@ -123,8 +142,8 @@ export function ph_event_bell_lap_lane_touch(
     laneNumber: number,
     currentCount: number,
     event: string
-) {
-    return postHog?.capture("bell_lap_lane_touch", {
+): CaptureResult | undefined {
+    return capturePostHogEvent(postHog, "bell_lap_lane_touch", {
         laneNumber,
         currentCount,
         event
@@ -144,8 +163,8 @@ export function ph_event_bell_lap_lane_override(
     laneNumber: number,
     delta: number,
     currentCount: number
-) {
-    return postHog?.capture("bell_lap_lane_override", {
+): CaptureResult | undefined {
+    return capturePostHogEvent(postHog, "bell_lap_lane_override", {
         laneNumber,
         delta,
         currentCount
@@ -163,8 +182,8 @@ export function ph_event_bell_lap_lane_toggle_empty(
     postHog: PostHog | undefined,
     laneNumber: number,
     isEmpty: boolean
-) {
-    return postHog?.capture("bell_lap_lane_toggle_empty", {
+): CaptureResult | undefined {
+    return capturePostHogEvent(postHog, "bell_lap_lane_toggle_empty", {
         laneNumber,
         isEmpty
     });
