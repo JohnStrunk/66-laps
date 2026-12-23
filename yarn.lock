@@ -42,7 +42,7 @@ __metadata:
     jspdf: "npm:4.2.1"
     jspdf-autotable: "npm:5.0.9"
     lucide-react: "npm:1.93.0"
-    monocart-coverage-reports: "npm:3.3.1"
+    monocart-coverage-reports: "npm:3.3.2"
     motion: "npm:15.0.3"
     next: "npm:16.5.2"
     next-themes: "npm:0.4.6"
@@ -5230,12 +5230,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"acorn@npm:^8.19.0":
-  version: 8.19.0
-  resolution: "acorn@npm:8.19.0"
+"acorn@npm:^8.19.2":
+  version: 8.19.2
+  resolution: "acorn@npm:8.19.2"
   bin:
     acorn: bin/acorn
-  checksum: 10c0/21007e0ca638dd13d44a0ad26856b7a885cc6c4319cd2bc71694bc8ec3f0606c23ecd12b157e167f909d9d2b2d68d5b50fe3f54211b1aab7c3451a7c801fe62e
+  checksum: 10c0/516a1ece96b716c478762da1a65d89cd0ad4e9bd38626ca01bfad8f13b39d709d3fe709172cade7a6a64e025ffd12d14d17427bb44055d8680222e4738d51d76
   languageName: node
   linkType: hard
 
@@ -8976,12 +8976,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"monocart-coverage-reports@npm:3.3.1":
-  version: 3.3.1
-  resolution: "monocart-coverage-reports@npm:3.3.1"
+"monocart-coverage-reports@npm:3.3.2":
+  version: 3.3.2
+  resolution: "monocart-coverage-reports@npm:3.3.2"
   dependencies:
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
-    acorn: "npm:^8.19.0"
+    acorn: "npm:^8.19.2"
     acorn-loose: "npm:^8.5.2"
     acorn-walk: "npm:^8.3.5"
     commander: "npm:^15.1.0"
@@ -8994,12 +8994,12 @@ __metadata:
     istanbul-reports: "npm:^3.2.0"
     lz-utils: "npm:^2.1.1"
     monocart-locator: "npm:^2.0.0"
-    node-stream-zip: "npm:^1.16.0"
-    ws: "npm:^8.23.0"
+    node-stream-zip: "npm:^1.17.0"
+    ws: "npm:^8.23.2"
     yazl: "npm:^3.3.1"
   bin:
     mcr: lib/cli.js
-  checksum: 10c0/2ad21883ae2697955e93478a065fcd0a71d14f119b32823374006ba4320904b87239c1ddfc80f298bf728a9682b13e641c0d1d69ac88bf139884e3b6090881a3
+  checksum: 10c0/8a524050e72bb8dd53d853775ad6ceb531415f89397a3f2f45cd32f77e79eb25e60df6b9f47650639fe3cef57003c29688fdf8460edcf762cc1e0d53488810a9
   languageName: node
   linkType: hard
 
@@ -9219,7 +9219,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-stream-zip@npm:^1.16.0":
+"node-stream-zip@npm:^1.17.0":
   version: 1.17.0
   resolution: "node-stream-zip@npm:1.17.0"
   checksum: 10c0/97f9fdf47be1df75bb129b9373f08ffe1853710628845e69c23688483ed431acb524a4d1682afda5706db8b70eafc1202d72aa423c4638b281b86a55acae9d78
@@ -12735,6 +12735,21 @@ __metadata:
     utf-8-validate:
       optional: true
   checksum: 10c0/32af99bf5f81d55a76446de997d4335e4a2597f2d70ed6e1955fad2df397f48ed076ccc26595980890b71da68e72bfa87f7a99f7a8d2e8f65f2a998ea32b8c68
+  languageName: node
+  linkType: hard
+
+"ws@npm:^8.23.2":
+  version: 8.23.4
+  resolution: "ws@npm:8.23.4"
+  peerDependencies:
+    bufferutil: ^4.0.1
+    utf-8-validate: ">=5.0.2"
+  peerDependenciesMeta:
+    bufferutil:
+      optional: true
+    utf-8-validate:
+      optional: true
+  checksum: 10c0/81233c045521475503b5d7a36d60103bdafbdbb9640ef2c6413e1f11002cc0c88271ddfe0a0df1370e4d8d2021cffeaf25bab16c01eb4b7946f1b1ab0f31b836
   languageName: node
   linkType: hard
 
