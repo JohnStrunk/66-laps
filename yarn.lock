@@ -48,7 +48,7 @@ __metadata:
     next-themes: "npm:0.4.6"
     pixi.js: "npm:8.23.0"
     playwright: "npm:1.66.0"
-    posthog-js: "npm:1.461.0"
+    posthog-js: "npm:1.462.0"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
     storybook: "npm:11.0.6"
@@ -3211,7 +3211,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/browser-common@npm:^0.16.6":
+"@posthog/browser-common@npm:^0.16.7":
   version: 0.16.15
   resolution: "@posthog/browser-common@npm:0.16.15"
   dependencies:
@@ -3224,7 +3224,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/core@npm:^1.73.3":
+"@posthog/core@npm:^1.73.4":
   version: 1.74.1
   resolution: "@posthog/core@npm:1.74.1"
   dependencies:
@@ -3242,7 +3242,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/types@npm:^1.429.0, @posthog/types@npm:^1.430.2":
+"@posthog/types@npm:^1.429.1, @posthog/types@npm:^1.430.2":
   version: 1.430.2
   resolution: "@posthog/types@npm:1.430.2"
   checksum: 10c0/aac4fe0301826bbf7b9cc33471c5d42057a6569f098a5dce5ca032ab55c377e83be0b1a1db0a447e1130b96b93b9eee5f2e6d62f969a87e5772ca43fd46c210e
@@ -9857,13 +9857,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"posthog-js@npm:1.461.0":
-  version: 1.461.0
-  resolution: "posthog-js@npm:1.461.0"
+"posthog-js@npm:1.462.0":
+  version: 1.462.0
+  resolution: "posthog-js@npm:1.462.0"
   dependencies:
-    "@posthog/browser-common": "npm:^0.16.6"
-    "@posthog/core": "npm:^1.73.3"
-    "@posthog/types": "npm:^1.429.0"
+    "@posthog/browser-common": "npm:^0.16.7"
+    "@posthog/core": "npm:^1.73.4"
+    "@posthog/types": "npm:^1.429.1"
     core-js: "npm:^3.49.0"
     dompurify: "npm:^3.5.0"
     fflate: "npm:^0.4.8"
@@ -9879,7 +9879,7 @@ __metadata:
       optional: true
     react:
       optional: true
-  checksum: 10c0/88b0b6926f1da8b078fb05c2da220067443cda5ba4163087d0aa6fdb16343ed5473cb344da32a23f6595c2b37a5dbaa679adbd306a805f84fdcca0dabc184a0b
+  checksum: 10c0/e812482341851d2c901926515780d6df8c395b0e6e2e0ac517c93d0b7b3f8df9f5484904e13b652e1aae685c4a73d54f430983d7c6eaae74673e9ad9f5f8266a
   languageName: node
   linkType: hard
 
