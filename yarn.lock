@@ -48,7 +48,7 @@ __metadata:
     next-themes: "npm:0.4.6"
     pixi.js: "npm:8.23.0"
     playwright: "npm:1.66.0"
-    posthog-js: "npm:1.464.1"
+    posthog-js: "npm:1.465.0"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
     storybook: "npm:11.0.7"
@@ -3211,20 +3211,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/browser-common@npm:^0.16.9":
-  version: 0.16.16
-  resolution: "@posthog/browser-common@npm:0.16.16"
+"@posthog/browser-common@npm:^0.16.10":
+  version: 0.16.17
+  resolution: "@posthog/browser-common@npm:0.16.17"
   dependencies:
-    "@posthog/core": "npm:^1.74.2"
+    "@posthog/core": "npm:^1.74.3"
     "@posthog/types": "npm:^1.430.2"
     dompurify: "npm:^3.5.0"
     fflate: "npm:^0.4.8"
     preact: "npm:^10.29.3"
-  checksum: 10c0/d306b9ec7693d87bdea4eb6c86bc58c4c70dafed57e07526752de2f16834ccd616daad0fba86b639e4a88f9f7fb4aabbc0cfb7eef65432f9a36bc906ad192289
+  checksum: 10c0/3410c90ae70c43fb3a1b76ef800be1ff9ed58f625d4f04660cbb5d29b996cc485be14625f89565a32c2db4b80b4224aef14790d1b573b4f329920035a1ef15bb
   languageName: node
   linkType: hard
 
-"@posthog/core@npm:^1.73.6, @posthog/core@npm:^1.74.2":
+"@posthog/core@npm:^1.73.6":
   version: 1.74.2
   resolution: "@posthog/core@npm:1.74.2"
   dependencies:
@@ -3233,7 +3233,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/types@npm:^1.429.3, @posthog/types@npm:^1.430.2":
+"@posthog/core@npm:^1.74.3":
+  version: 1.74.3
+  resolution: "@posthog/core@npm:1.74.3"
+  dependencies:
+    "@posthog/types": "npm:^1.430.2"
+  checksum: 10c0/ff39aa3a0ffec397c905445bf07ee89c0a80f85e3704f90a42fa6a2f5edbdd1c9d69b283e2ba45cc1f05581a99a7857750c0c6854c56a93a9b24df8cb39e710b
+  languageName: node
+  linkType: hard
+
+"@posthog/types@npm:^1.430.0, @posthog/types@npm:^1.430.2":
   version: 1.430.2
   resolution: "@posthog/types@npm:1.430.2"
   checksum: 10c0/aac4fe0301826bbf7b9cc33471c5d42057a6569f098a5dce5ca032ab55c377e83be0b1a1db0a447e1130b96b93b9eee5f2e6d62f969a87e5772ca43fd46c210e
@@ -9848,13 +9857,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"posthog-js@npm:1.464.1":
-  version: 1.464.1
-  resolution: "posthog-js@npm:1.464.1"
+"posthog-js@npm:1.465.0":
+  version: 1.465.0
+  resolution: "posthog-js@npm:1.465.0"
   dependencies:
-    "@posthog/browser-common": "npm:^0.16.9"
+    "@posthog/browser-common": "npm:^0.16.10"
     "@posthog/core": "npm:^1.73.6"
-    "@posthog/types": "npm:^1.429.3"
+    "@posthog/types": "npm:^1.430.0"
     core-js: "npm:^3.49.0"
     dompurify: "npm:^3.5.0"
     fflate: "npm:^0.4.8"
@@ -9869,7 +9878,7 @@ __metadata:
       optional: true
     react:
       optional: true
-  checksum: 10c0/728d9d874e71d3dd8589d8b35e48b23819cf1fe58e33242f526c6ba712d652693a0dcc38be906795faf9f687773764f1abb8055881aa1ece618ea1ab134d8815
+  checksum: 10c0/5a8497ff81ac3220c27a5110b26b07445b40d31b3c09232c0d8d03e9bf9c55dd1d40e60356a380597056edcccc415069cebc33a522a40090683989514de79007
   languageName: node
   linkType: hard
 
