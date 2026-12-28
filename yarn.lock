@@ -53,7 +53,7 @@ __metadata:
     react-dom: "npm:19.3.1"
     storybook: "npm:11.0.7"
     tailwindcss: "npm:4.3.5"
-    three: "npm:0.187.0"
+    three: "npm:0.188.0"
     tsx: "npm:4.23.16"
     typescript: "npm:6.0.3"
     vite: "npm:8.4.4"
@@ -11455,10 +11455,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"three@npm:0.187.0":
-  version: 0.187.0
-  resolution: "three@npm:0.187.0"
-  checksum: 10c0/5c2cfeacbbf7203c3b34305d439cc5c7e9b1a3c2844528c708b2afa36788d25665fabc562212e09cc3981d5d591a31cb20ed3aa506d7cbf6c1720d21e3ea4f3f
+"three@npm:0.188.0":
+  version: 0.188.0
+  resolution: "three@npm:0.188.0"
+  checksum: 10c0/a0ef2e7eb06e086d131eb6ba0a4e18f88c4dca6edb2f8a5ffeb599b5905af8ba40a13d0697fba830476adc62347545c5c763369400fc84563710a56f5fffb77a
   languageName: node
   linkType: hard
 
