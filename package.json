@@ -25,7 +25,7 @@
     "@react-three/drei": "10.7.9",
     "@react-three/fiber": "9.8.2",
     "@sentry/nextjs": "11.29.0",
-    "@types/three": "0.187.0",
+    "@types/three": "0.188.0",
     "jspdf": "4.2.1",
     "jspdf-autotable": "5.0.9",
     "lucide-react": "1.94.0",
