@@ -59,7 +59,7 @@ __metadata:
     vite: "npm:8.4.5"
     vitest: "npm:5.1.2"
     webpack: "npm:5.114.2"
-    zustand: "npm:5.1.0"
+    zustand: "npm:5.1.1"
   languageName: unknown
   linkType: soft
 
@@ -12874,9 +12874,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zustand@npm:5.1.0":
-  version: 5.1.0
-  resolution: "zustand@npm:5.1.0"
+"zustand@npm:5.1.1":
+  version: 5.1.1
+  resolution: "zustand@npm:5.1.1"
   peerDependencies:
     "@types/react": ">=18.0.0"
     immer: ">=9.0.6"
@@ -12891,7 +12891,7 @@ __metadata:
       optional: true
     use-sync-external-store:
       optional: true
-  checksum: 10c0/cde7f90e7eb1b8340046aafae12e73b027cb6ef05bdc7e5bc124c6928af50eacbbdaf09ad3c50123de309d4edadbb57dade5b979c089e5a9910ccaecb78405b0
+  checksum: 10c0/6026a58603991e285957d1f9c3c5dbd114db2c80b6c6f18c22c0c28714b4055afe047493423b01f857e67bce32637c0d8d7bec75ad36c559c1b9dafa8114892f
   languageName: node
   linkType: hard
 
