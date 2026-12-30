@@ -28,7 +28,7 @@
     "@types/three": "0.188.0",
     "jspdf": "4.2.1",
     "jspdf-autotable": "5.0.9",
-    "lucide-react": "1.95.0",
+    "lucide-react": "1.96.0",
     "motion": "15.0.3",
     "next": "16.5.3",
     "next-themes": "0.4.6",
