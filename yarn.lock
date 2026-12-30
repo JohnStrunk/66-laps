@@ -17,7 +17,7 @@ __metadata:
     "@opentelemetry/context-async-hooks": "npm:3.2.0"
     "@opentelemetry/core": "npm:3.2.0"
     "@opentelemetry/sdk-trace-base": "npm:2.12.0"
-    "@pixi/react": "npm:9.0.0"
+    "@pixi/react": "npm:9.0.1"
     "@playwright/test": "npm:1.66.1"
     "@react-three/drei": "npm:10.7.9"
     "@react-three/fiber": "npm:9.8.2"
@@ -3183,20 +3183,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pixi/react@npm:9.0.0":
-  version: 9.0.0
-  resolution: "@pixi/react@npm:9.0.0"
+"@pixi/react@npm:9.0.1":
+  version: 9.0.1
+  resolution: "@pixi/react@npm:9.0.1"
   dependencies:
     its-fine: "npm:^2.0.0"
     react-reconciler: "npm:0.31.0"
   peerDependencies:
-    "@pixi/3d": ^0.1.0
+    "@pixi/3d": ^0.1.0 || ^0.2.0
     pixi.js: ^8.2.6
     react: ">=19.0.0"
   peerDependenciesMeta:
     "@pixi/3d":
       optional: true
-  checksum: 10c0/7ccd7f75827dfc4c3c2f25a7b169591948de28a89941eae9d1b71c985ebc238397148202e9c770d7fd01c29c57df4dc071e4d5aa80f6c4f9ce37c46bc6108efc
+  checksum: 10c0/66786dc54e864b9f3f791edff12a4b76375bc3a8c9439135bd0f0da60d74e8753c0c9217e8bd305ec1210ca39e8bef49635eadb48fab4e7de96bca8557c9fc9f
   languageName: node
   linkType: hard
 
